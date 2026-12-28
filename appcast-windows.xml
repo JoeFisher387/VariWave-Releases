@@ -26,5 +26,17 @@
         <title>VariWave Studio for Windows</title>
         <description>Releases of VariWave Studio for Windows</description>
         <language>en</language>
+        <item>
+            <title>VariWave Studio 0.1.0</title>
+            <pubDate>Mon, 28 Dec 2026 12:29:07 GMT</pubDate>
+            <sparkle:version>0.1.0</sparkle:version>
+            <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<ul><li>First test version.</li></ul>]]></description>
+            <enclosure url="https://github.com/JoeFisher387/VariWave-Releases/releases/download/v0.1.0/VariWaveStudio-0.1.0-Windows-x64-Setup.exe"
+                       sparkle:os="windows-x64" sparkle:installerArguments="/SILENT /SP-"
+                       sparkle:edSignature="YEkL1EsTQNEfsVOHm9PcJMtjtQTBXR5JyoUKJnvFhYWDlzeUg24BEPHR+mACszPFYUi4AAcZlYerutxo4ZJGBA=="
+                       length="235322625"
+                       type="application/octet-stream" />
+        </item>
     </channel>
 </rss>
