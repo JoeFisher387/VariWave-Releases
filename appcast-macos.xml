@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- VariWave Studio update feed for macOS (spec 22 §3). The live copy is appcast-macos.xml on the main
+     branch of github.com/JoeFisher387/VariWave-Releases; this file is its starting template.
+     Add one <item> per release, newest first. Release steps: apps/VariWaveStudio/packaging/README.md.
+
+     Example item (copy it above this comment and fill in the real values):
+
+        <item>
+            <title>VariWave Studio 0.1.1</title>
+            <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+            <sparkle:version>0.1.1</sparkle:version>
+            <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <ul><li>What's new, in a sentence or two per change.</li></ul>
+            ]]></description>
+            <enclosure url="https://github.com/JoeFisher387/VariWave-Releases/releases/download/v0.1.1/VariWaveStudio-0.1.1-macOS.dmg"
+                       sparkle:os="macos"
+                       sparkle:edSignature="SIGNATURE FROM winsparkle-tool sign"
+                       length="FILE SIZE IN BYTES FROM winsparkle-tool sign"
+                       type="application/octet-stream" />
+        </item>
+-->
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+    <channel>
+        <title>VariWave Studio for macOS</title>
+        <description>Releases of VariWave Studio for macOS</description>
+        <language>en</language>
+    </channel>
+</rss>
