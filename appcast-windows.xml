@@ -9,7 +9,6 @@
             <title>VariWave Studio 0.1.1</title>
             <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
             <sparkle:version>0.1.1</sparkle:version>
-            <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
                 <ul><li>What's new, in a sentence or two per change.</li></ul>
             ]]></description>
@@ -26,6 +25,17 @@
         <title>VariWave Studio for Windows</title>
         <description>Releases of VariWave Studio for Windows</description>
         <language>en</language>
+        <item>
+            <title>VariWave Studio 0.1.2</title>
+            <pubDate>Mon, 28 Dec 2026 18:26:22 GMT</pubDate>
+            <sparkle:version>0.1.2</sparkle:version>
+            <description><![CDATA[<ul><li>New instrument, VariFlip: load an old song, pick a section, and click presets to pull out the vocals, drums, bass, piano or melody, clean it up, or change it (chipmunk soul, dusty lo-fi and more). Then play it whole or in chops. It also comes as a plugin for other DAWs.</li><li>An opening screen shows the version and what is loading.</li><li>The first time you open VariWave after an update, it shows what&#x27;s new.</li><li>Clearer sound: brighter treble and no false tones in audio clips, samples, synths and delays, and a limiter that catches every peak. Songs you already made get this too.</li><li>VariWave now uses your computer&#x27;s default speakers by itself, and Play tells you if no sound output is working.</li><li>A song saved by a newer VariWave now says so when you open it.</li><li>VariWave&#x27;s plugins in other DAWs keep a sound they can&#x27;t read instead of losing it.</li><li>Fixed a crash in VariVault.</li><li>Right-click menus in more places. Right-click the empty space below the channels to add a channel, or empty space in the Playlist, Piano Roll, Mixer or Browser. Right-click still deletes clips and notes; hold Shift to get a menu for one instead.</li><li>If you leave VariWave open, it looks for updates about once an hour, but not while you play or record.</li></ul>]]></description>
+            <enclosure url="https://github.com/JoeFisher387/VariWave-Releases/releases/download/v0.1.2/VariWaveStudio-0.1.2-Windows-x64-Setup.exe"
+                       sparkle:os="windows-x64" sparkle:installerArguments="/SILENT /SP-"
+                       sparkle:edSignature="e6MQHdz7fZecB+TPXqrMEo155GC4pEBQh8TxYbAtHZ5bx00mDoMDHPezhh5Wlk8I1P51ZzmwtGwgcrpQPHzwAA=="
+                       length="337803712"
+                       type="application/octet-stream" />
+        </item>
         <item>
             <title>VariWave Studio 0.1.1</title>
             <pubDate>Mon, 28 Dec 2026 13:41:58 GMT</pubDate>
