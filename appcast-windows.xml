@@ -26,6 +26,17 @@
         <description>Releases of VariWave Studio for Windows</description>
         <language>en</language>
         <item>
+            <title>VariWave Studio 0.1.4</title>
+            <pubDate>Tue, 29 Dec 2026 12:57:23 GMT</pubDate>
+            <sparkle:version>0.1.4</sparkle:version>
+            <description><![CDATA[<ul><li>A trap drum kit comes with VariWave: 78 sounds (808s, kicks, snares, claps, hi-hats, open hats and cymbals) in the Browser under Sound packs. Click one to hear it, or drag it to the Channel Rack. The 808s are tuned to C.</li><li>The VariWave Mega Pack: 495 more sounds in 13 trap and rap styles, from orchestral trap and drill to plugg and rage, each with its own 808s, drums and melodic sounds, plus an FX folder with risers, impacts, sirens and more.</li><li>Add your own sound packs: click &quot;+ Pack&quot; in the Browser, or drag a folder or a .zip onto it.</li><li>Click a channel again to hide its window. Whatever window you click now comes to the front.</li><li>Mixer: every effect now has mute and remove buttons and a dry/wet knob you can see, and a new effect no longer starts muted if the one you removed was muted.</li><li>VariMood: pick a few words like Moody or Happy, and a genre, and get a chord progression in the Piano Roll. Press Alt+E.</li><li>Lock to key: pick a key at the top of the Piano Roll, such as C# minor, and press Lock. Everything you draw, move or play then stays in that key: a wrong key plays the nearest right note. Drums and drum samples are left alone, and you can switch the lock on or off for any channel in the key menu. Notes you already wrote don&#x27;t change unless you ask.</li><li>A plugin that freezes while VariWave scans it no longer leaves a hidden copy of VariWave running.</li></ul>]]></description>
+            <enclosure url="https://github.com/JoeFisher387/VariWave-Releases/releases/download/v0.1.4/VariWaveStudio-0.1.4-Windows-x64-Setup.exe"
+                       sparkle:os="windows-x64" sparkle:installerArguments="/SILENT /SP-"
+                       sparkle:edSignature="gDs9HnPBcpuu+tnh7SoaIGEVbFr36dwY8n3YMQ3CCV04m3CPyvQn/oEpodn8JsfZLolx+lFuZA4qOTqqJJqlAg=="
+                       length="391853356"
+                       type="application/octet-stream" />
+        </item>
+        <item>
             <title>VariWave Studio 0.1.2</title>
             <pubDate>Mon, 28 Dec 2026 18:26:22 GMT</pubDate>
             <sparkle:version>0.1.2</sparkle:version>
