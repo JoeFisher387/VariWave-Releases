@@ -26,6 +26,17 @@
         <description>Releases of VariWave Studio for Windows</description>
         <language>en</language>
         <item>
+            <title>VariWave Studio 0.1.6</title>
+            <pubDate>Tue, 29 Dec 2026 17:24:37 GMT</pubDate>
+            <sparkle:version>0.1.6</sparkle:version>
+            <description><![CDATA[<ul><li>New instrument, VariRiff: 370 ready-made arps, from trap, drill and rage to house, trance, lo-fi and cinematic. Hold a key or a chord and it plays, locked to your song&#x27;s bars. Add it with &quot;+ Channel&quot;; it also comes as a plugin for other DAWs.</li><li>Every arp has up to 32 steps you can draw: loudness, pitch in half steps and octaves, length, repeats, which of its two sounds plays, tone and color. So the sound can change as the pattern plays.</li><li>Put any pattern on any sound, including all of VariVault&#x27;s. &quot;Surprise me&quot; mixes two arps, and &quot;Vary it&quot; makes another take.</li><li>Automate anything: right-click any knob, list, fader or sound, in any window, to move it over the song or let it vary from play to play. Tempo and presets too.</li><li>Step graph: press Ctrl+K (Cmd+K on a Mac) or Graph at the top of the Channel Rack to draw the velocity, pan and pitch of each step. Right-drag draws a straight line, and Alt+drag puts steps back.</li><li>New Audio Editor (Ctrl+E): cut, trim, fade, reverse, clean up noise, and change speed or pitch. Open it from an audio clip, a Sampler or the Browser. Your original sound is never changed.</li><li>Effect chains: save all the effects on a Mixer strip and load them in any song. 14 ready-made chains are included, for vocals, drums, bass, melodies and the master.</li><li>VariVault&#x27;s arpeggiator can follow your song&#x27;s bars, so it stays on the beat even when you play a key a little early or late. New channels do this by themselves; for older ones, set Follow to Song&#x27;s bars.</li></ul>]]></description>
+            <enclosure url="https://github.com/JoeFisher387/VariWave-Releases/releases/download/v0.1.6/VariWaveStudio-0.1.6-Windows-x64-Setup.exe"
+                       sparkle:os="windows-x64" sparkle:installerArguments="/SILENT /SP-"
+                       sparkle:edSignature="3XOq21Xq4uuSG73uVRPwclmeGll6+tvYqdXlGBdUpKC3QHPWrIjeWG0VZxokrvPZbZjz2QUfQMCXtwMHWVObBA=="
+                       length="404881534"
+                       type="application/octet-stream" />
+        </item>
+        <item>
             <title>VariWave Studio 0.1.4</title>
             <pubDate>Tue, 29 Dec 2026 12:57:23 GMT</pubDate>
             <sparkle:version>0.1.4</sparkle:version>
